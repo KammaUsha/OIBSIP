@@ -54,4 +54,4 @@ A simple and responsive temperature converter website developed using HTML, CSS,
 Oasis Infobyte – Web Development and Designing Internship
 
 ## Task
-Level 1 – Task 3: Personal Portfolio Website.
+Level 1 – Task 2: Personal Portfolio Website.
