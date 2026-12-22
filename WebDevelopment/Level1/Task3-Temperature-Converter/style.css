@@ -1,1 +1,141 @@
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #e0f2fe);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: #243b53;
+}
+
+.converter-container {
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    border-radius: 15px;
+    padding: 35px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.temperature-icon {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.header h1 {
+    color: #174ea6;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.converter-box {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 8px;
+    margin-top: 15px;
+    color: #334155;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 16px;
+    outline: none;
+    background: #f8fafc;
+}
+
+input:focus,
+select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 5px rgba(37, 99, 235, 0.2);
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 7px;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #174ea6;
+}
+
+.result {
+    margin-top: 22px;
+    padding: 18px;
+    background: #eff6ff;
+    border-left: 4px solid #2563eb;
+    border-radius: 7px;
+    text-align: center;
+    font-size: 17px;
+    font-weight: bold;
+    color: #174ea6;
+    overflow-wrap: anywhere;
+}
+
+.reset-btn {
+    background: #64748b;
+    margin-top: 12px;
+}
+
+.reset-btn:hover {
+    background: #475569;
+}
+
+footer {
+    text-align: center;
+    margin-top: 28px;
+    color: #64748b;
+    font-size: 12px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 480px) {
+
+    .converter-container {
+        padding: 22px;
+    }
+
+    .header h1 {
+        font-size: 23px;
+    }
+
+    .result {
+        font-size: 15px;
+    }
+}
+
