@@ -1,3 +1,4 @@
+/*GLOBAL STYLES*/
 
 * {
     margin: 0;
@@ -13,16 +14,27 @@ body {
     font-family: 'DM Sans', sans-serif;
     background: #F9F5ED;
     color: #354C3D;
+    overflow-x: hidden;
 }
 
-/* Navigation */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.section-padding {
+    padding: 85px 30px;
+}
+
+/*NAVIGATION*/
 
 .header {
     background: #F9F5ED;
     position: sticky;
     top: 0;
     z-index: 100;
-    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+    box-shadow: 0 2px 12px rgba(0,0,0,0.04);
 }
 
 .navbar {
@@ -32,6 +44,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 20px;
 }
 
 .logo {
@@ -57,7 +70,6 @@ body {
     text-decoration: none;
     font-size: 14px;
     font-weight: 600;
-    transition: 0.3s;
 }
 
 .nav-links a:hover {
@@ -71,9 +83,10 @@ body {
     border-radius: 30px;
     text-decoration: none;
     font-size: 13px;
+    white-space: nowrap;
 }
 
-/* Hero Section */
+/*HERO SECTION*/
 
 .hero {
     max-width: 1200px;
@@ -84,8 +97,10 @@ body {
     gap: 50px;
 }
 
-.hero-content {
+.hero-content,
+.hero-image {
     flex: 1;
+    min-width: 0;
 }
 
 .small-heading {
@@ -98,7 +113,7 @@ body {
 
 .hero h1 {
     font-family: 'Playfair Display', serif;
-    font-size: 55px;
+    font-size: clamp(35px, 4.5vw, 55px);
     line-height: 1.2;
     margin-bottom: 20px;
     color: #355B45;
@@ -132,10 +147,6 @@ body {
     transform: translateY(-3px);
 }
 
-.hero-image {
-    flex: 1;
-}
-
 .hero-image img {
     width: 100%;
     height: 450px;
@@ -143,7 +154,7 @@ body {
     border-radius: 180px 180px 15px 15px;
 }
 
-/* Welcome Strip */
+/*WELCOME STRIP*/
 
 .welcome {
     background: #F2E5E1;
@@ -162,11 +173,7 @@ body {
     color: #D18D91;
 }
 
-/* Common Sections */
-
-.section-padding {
-    padding: 85px 30px;
-}
+/*SECTION HEADINGS*/
 
 .section-heading {
     text-align: center;
@@ -187,13 +194,13 @@ body {
     font-size: 14px;
 }
 
-/* Flower Cards */
+/*FLOWER COLLECTION*/
 
 .flower-container {
     max-width: 1100px;
     margin: auto;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 28px;
 }
 
@@ -201,7 +208,7 @@ body {
     background: white;
     border-radius: 15px;
     overflow: hidden;
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
     transition: 0.3s;
 }
 
@@ -237,7 +244,7 @@ body {
     font-size: 18px;
 }
 
-/* About Section */
+/*ABOUT SECTION */
 
 .about {
     background: #F2E5E1;
@@ -251,6 +258,7 @@ body {
 .about-image,
 .about-content {
     flex: 1;
+    min-width: 0;
 }
 
 .about-image img {
@@ -276,13 +284,13 @@ body {
     margin-top: 10px;
 }
 
-/* Features */
+/*FEATURES */
 
 .feature-container {
     max-width: 1050px;
     margin: auto;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 25px;
 }
 
@@ -291,7 +299,7 @@ body {
     text-align: center;
     padding: 35px 20px;
     border-radius: 15px;
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
 }
 
 .feature-icon {
@@ -312,7 +320,7 @@ body {
     line-height: 1.7;
 }
 
-/* Contact */
+/*CONTACT*/
 
 .contact {
     background: #355B45;
@@ -335,7 +343,7 @@ body {
     color: #263D30;
 }
 
-/* Footer */
+/* FOOTER*/
 
 .footer {
     background: #263D30;
@@ -371,45 +379,66 @@ body {
     margin-top: 25px !important;
 }
 
-/* Responsive Design */
+/*TABLET RESPONSIVE*/
 
 @media (max-width: 900px) {
-
-    .hero {
-        gap: 30px;
-    }
-
-    .hero h1 {
-        font-size: 43px;
+    .flower-container,
+     .feature-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+    .navbar {
+        padding: 18px 20px;
+        gap: 12px;
     }
 
     .nav-links {
         gap: 15px;
     }
 
+    .hero {
+        gap: 30px;
+        padding: 50px 25px;
+    }
+
+    .hero-image img {
+        height: 370px;
+    }
+
     .about {
-        gap: 35px;
+        gap: 30px;
+        padding: 60px 25px;
+    }
+
+    .about-image img {
+        height: 350px;
+    }
+
+    .flower-container,
+    .feature-container {
+        gap: 18px;
     }
 }
+
+/*MOBILE RESPONSIVE*/
 
 @media (max-width: 650px) {
 
     .navbar {
-        flex-wrap: wrap;
-        justify-content: center;
+        flex-direction: column;
+        padding: 18px 12px;
         gap: 15px;
-        padding: 18px;
     }
 
     .logo {
-        width: 100%;
+        font-size: 25px;
         text-align: center;
     }
 
     .nav-links {
-        gap: 16px;
-        flex-wrap: wrap;
+        gap: 18px;
         justify-content: center;
+        flex-wrap: wrap;
     }
 
     .nav-links a {
@@ -422,54 +451,132 @@ body {
 
     .hero {
         flex-direction: column;
-        padding: 45px 20px;
+        padding: 40px 20px;
+        gap: 30px;
         text-align: center;
     }
 
+    .hero-content,
+    .hero-image {
+        width: 100%;
+    }
+
     .hero h1 {
-        font-size: 39px;
+        font-size: 36px;
     }
 
     .hero-description {
+        font-size: 14px;
         margin-left: auto;
         margin-right: auto;
     }
 
     .hero-image img {
-        height: 350px;
-        border-radius: 130px 130px 15px 15px;
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        border-radius: 110px 110px 15px 15px;
     }
 
     .welcome {
-        gap: 15px;
-        font-size: 14px;
+        gap: 12px;
+        padding: 20px 10px;
+        font-size: 13px;
     }
 
     .section-padding {
-        padding: 60px 20px;
+        padding: 55px 18px;
+    }
+
+    .section-heading {
+        margin-bottom: 30px;
     }
 
     .section-heading h2,
     .about-content h2,
     .contact h2 {
-        font-size: 30px;
+        font-size: 28px;
     }
 
-    .flower-container,
-    .feature-container {
+    .flower-container {
         grid-template-columns: 1fr;
+        gap: 25px;
     }
 
     .flower-card img {
-        height: 280px;
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
     }
 
     .about {
         flex-direction: column;
-        padding: 60px 20px;
+        padding: 55px 20px;
+        gap: 30px;
+    }
+
+    .about-image,
+    .about-content {
+        width: 100%;
     }
 
     .about-image img {
-        height: 300px;
+        width: 100%;
+        height: 280px;
+        object-fit: cover;
+    }
+
+    .feature-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .feature-card {
+        padding: 30px 20px;
+    }
+
+    .contact {
+        padding: 55px 18px;
+    }
+
+    .footer {
+        padding: 35px 15px;
+    }
+}
+
+/*SMALL MOBILE DEVICES */
+
+@media (max-width: 380px) {
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 31px;
+    }
+
+    .small-heading {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .welcome {
+        font-size: 12px;
+        gap: 8px;
+    }
+
+    .section-heading h2,
+    .about-content h2,
+    .contact h2 {
+        font-size: 25px;
+    }
+
+    .flower-info {
+        padding: 18px;
+    }
+
+    .social-links a {
+        margin: 0 7px;
     }
 }
