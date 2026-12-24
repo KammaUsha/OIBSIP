@@ -9,53 +9,49 @@
 <body>
 
     <div class="container">
+
         <header>
-            <!-- To-Do Header Banner -->
-               <div class="todo-header">
-                     <img src="https://cdn.dribbble.com/userupload/23480376/file/original-f61c5b8ae8d55eed8b35269be0f81848.png" alt="My To-Do List Header">
-              </div>
+            <div class="todo-header">
+                <img src="https://cdn.dribbble.com/userupload/23480376/file/original-f61c5b8ae8d55eed8b35269be0f81848.png"
+                     alt="My To-Do List Header">
+            </div>
+
             <h1>My To-Do List</h1>
             <p>Organize your day, one task at a time.</p>
         </header>
 
-        <section class="task-input">
-            <input
-                type="text"
-                id="taskInput"
-                placeholder="Enter your new task..."
-                maxlength="150"
-            >
-            <button id="addBtn">+ Add Task</button>
-        </section>
+        <div class="input-box">
+            <input type="text" id="taskInput" placeholder="Enter your task...">
+            <button onclick="addTask()">+ Add Task</button>
+        </div>
 
         <div class="task-sections">
 
-            <section class="task-box">
-                <h2>
-                    Pending Tasks
+            <div class="task-box pending">
+                <h2>🕒 Pending Tasks
                     <span id="pendingCount">0 pending</span>
                 </h2>
-                <ul id="pendingList" class="task-list"></ul>
-            </section>
+                <ul class="task-list" id="pendingList"></ul>
+            </div>
 
-            <section class="task-box">
-                <h2>
-                    Completed Tasks
+            <div class="task-box completed">
+                <h2>✔ Completed Tasks
                     <span id="completedCount">0 completed</span>
                 </h2>
-                <ul id="completedList" class="task-list"></ul>
-            </section>
+                <ul class="task-list" id="completedList"></ul>
+            </div>
 
         </div>
 
         <footer>
-               <div class="quote-box">
-                   <div class="quote-icon">❝</div>
-                       <p>"Small steps every day lead to big achievements."</p>
-                        <span>— Stay Focused & Keep Going!</span>
-                   </div>
-              </div>
-         </footer>
+            <div class="quote-box">
+                <div class="quote-icon">❝</div>
+                <p>"Small steps every day lead to big achievements."</p>
+                <span>— Stay Focused & Keep Going!</span>
+            </div>
+        </footer>
+
+    </div>
 
     <script src="script.js"></script>
 </body>
