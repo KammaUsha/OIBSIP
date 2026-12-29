@@ -1,5 +1,6 @@
 
-const temperatureInput = document.getElementById("temperature");
+
+    const temperatureInput = document.getElementById("temperature");
 const fromUnit = document.getElementById("fromUnit");
 const toUnit = document.getElementById("toUnit");
 const convertBtn = document.getElementById("convertBtn");
